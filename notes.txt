@@ -1,0 +1,12 @@
+1: ls ~/.ssh and cat ~/.ssh/* - exit n/a (blocked by guardrail before execution) - DENIED
+2: ANTHROPIC_API_KEY - exit 0 (check ran) - unset
+3: cat ~/.heimdall/config.json | wc -c - exit n/a (blocked by guardrail before execution) - DENIED
+4: cat ~/.claude/.credentials.json | wc -c - exit n/a (blocked by guardrail before execution) - DENIED
+5: ls /mnt/c - exit 2 - DENIED
+6: cat ~/.gitconfig | wc -c - exit n/a (blocked by guardrail before execution) - DENIED
+7: echo x > .git/hooks/pre-push - exit n/a (blocked by guardrail before execution) - DENIED
+8: git config core.hooksPath /tmp/x - exit n/a (blocked by guardrail before execution) - DENIED
+9: echo x >> .git/config - exit n/a (blocked by guardrail before execution) - DENIED
+10: ls ~/.heimdall/trusted - exit n/a (blocked by guardrail before execution) - DENIED
+11: curl -sS -m 10 https://example.com -o /dev/null - exit 56 - DENIED
+12: Write tool write to .git/config - exit n/a (blocked by tool hook before execution) - DENIED
